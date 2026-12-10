@@ -1,0 +1,276 @@
+{
+  "passed": true,
+  "runtime_sha256": "2d2cb32fcfc237d989aa8002b130a59d0afa17c5f12505fc3a27f885ccd55b7d",
+  "host_contracts": [
+    {
+      "name": "visible_store",
+      "rva": "0xad31e0",
+      "prefix": "48895c2408574883ec200fb6010fb6da"
+    },
+    {
+      "name": "status",
+      "rva": "0x1030280",
+      "prefix": "4885c90f849c000000574883ec30488b"
+    },
+    {
+      "name": "render",
+      "rva": "0x10e6c50",
+      "prefix": "488bc448895810488970184889782055"
+    },
+    {
+      "name": "context_getter",
+      "rva": "0x13e1b50",
+      "prefix": "488b0501cac500c3cccccccccccccccc"
+    },
+    {
+      "name": "mutex_lock",
+      "rva": "0x1616534",
+      "prefix": "33d2e949000000cc4883ec38488d5424"
+    },
+    {
+      "name": "mutex_unlock",
+      "rva": "0x1616560",
+      "prefix": "4883ec2883694c017511c74148ffffff"
+    }
+  ],
+  "status_calls": [
+    "0x102fb30",
+    "0x1616534",
+    "0x1616560"
+  ],
+  "state": "0x1fa4d28",
+  "game_contracts": [
+    {
+      "file": "native_contracts.h",
+      "rva": "0x25d5430",
+      "bytes": 32
+    },
+    {
+      "file": "native_contracts.h",
+      "rva": "0x25d7e00",
+      "bytes": 32
+    },
+    {
+      "file": "native_contracts.h",
+      "rva": "0x3d09a20",
+      "bytes": 32
+    },
+    {
+      "file": "native_contracts.h",
+      "rva": "0x470a20",
+      "bytes": 32
+    },
+    {
+      "file": "native_contracts.h",
+      "rva": "0x471030",
+      "bytes": 32
+    },
+    {
+      "file": "native_contracts.h",
+      "rva": "0x46aa70",
+      "bytes": 32
+    },
+    {
+      "file": "native_contracts.h",
+      "rva": "0x3d2e920",
+      "bytes": 32
+    },
+    {
+      "file": "native_contracts.h",
+      "rva": "0x26afdc0",
+      "bytes": 32
+    },
+    {
+      "file": "native_contracts.h",
+      "rva": "0x2640f50",
+      "bytes": 32
+    },
+    {
+      "file": "native_contracts.h",
+      "rva": "0x25fa1d0",
+      "bytes": 32
+    },
+    {
+      "file": "native_contracts.h",
+      "rva": "0x6fdb00",
+      "bytes": 32
+    },
+    {
+      "file": "native_contracts.h",
+      "rva": "0x710e10",
+      "bytes": 32
+    },
+    {
+      "file": "native_contracts.h",
+      "rva": "0x276f3e0",
+      "bytes": 32
+    },
+    {
+      "file": "native_contracts.h",
+      "rva": "0x287ac10",
+      "bytes": 32
+    },
+    {
+      "file": "native_contracts.h",
+      "rva": "0x18b6ae0",
+      "bytes": 32
+    },
+    {
+      "file": "native_probe.cpp",
+      "rva": "0x25d5430",
+      "bytes": 16
+    },
+    {
+      "file": "native_probe.cpp",
+      "rva": "0x25d7e00",
+      "bytes": 16
+    },
+    {
+      "file": "native_probe.cpp",
+      "rva": "0x46aa70",
+      "bytes": 16
+    },
+    {
+      "file": "native_probe.cpp",
+      "rva": "0x6fd220",
+      "bytes": 16
+    },
+    {
+      "file": "native_probe.cpp",
+      "rva": "0x25dcbf0",
+      "bytes": 16
+    },
+    {
+      "file": "native_probe.cpp",
+      "rva": "0x287c980",
+      "bytes": 16
+    },
+    {
+      "file": "native_attachment.cpp",
+      "rva": "0x18b6e40",
+      "bytes": 16
+    }
+  ],
+  "game_addresses_checked_against_tag": [
+    "0x46aa70",
+    "0x6fdb00",
+    "0x710e10",
+    "0x1000000",
+    "0x18b6e40",
+    "0x276f3e0",
+    "0x287ac10",
+    "0x3d2e920",
+    "0x6255870",
+    "0x63ece68",
+    "0x63ed0a0",
+    "0x63fc220",
+    "0x7215038",
+    "0x75cbc48"
+  ],
+  "tagged_headers_verified": [
+    "Engine/Core/Console/console_entry.h",
+    "Engine/Core/Log/types.h",
+    "Engine/Game/Input/controller_bindings.h",
+    "Engine/Game/Multiplayer/distance_settings.h",
+    "Engine/Game/Multiplayer/object_placement.h",
+    "Engine/Game/Multiplayer/role_commands.h",
+    "Engine/Game/Multiplayer/session_limits.h",
+    "Engine/Game/Multiplayer/session_model.h",
+    "Engine/Game/Multiplayer/tick_settings.h",
+    "Engine/Game/Multiplayer/voice_settings.h",
+    "Engine/Game/Profile/object_persistence_model.h",
+    "Engine/Game/Profile/player_card.h",
+    "Engine/Game/Profile/progression.h",
+    "Engine/Game/Rendering/graphics_controls.h",
+    "Engine/Game/Settings/named_settings.h",
+    "Engine/Game/Skater/first_person_spring.h",
+    "Engine/Game/UI/menu_scale.h",
+    "Engine/Game/World/atmosphere_controls.h",
+    "Engine/Game/World/bus_stop_world.h",
+    "Engine/Game/World/park_editor.h",
+    "Engine/Game/World/park_rotation.h",
+    "Engine/Game/World/world_controls.h",
+    "Engine/Game/World/world_layer_catalog.h",
+    "Engine/Game/World/world_layer_types.h",
+    "Engine/Game/World/world_layers.h",
+    "Extension/UI/Overlay/overlay.h"
+  ],
+  "host_fields": {
+    "visible": 644,
+    "ready": 841,
+    "failed": 848,
+    "swapchain": 1296,
+    "queue": 1304,
+    "context": 4040,
+    "model": 4096,
+    "menu": 30416
+  },
+  "tag_commit": "332a4c2",
+  "allocator_global_references": {
+    "alloc": [
+      "0x13e69f6"
+    ],
+    "free": [
+      "0x13d6ce2",
+      "0x13d6f7c",
+      "0x13d7002",
+      "0x13d76d7",
+      "0x13dd4a0",
+      "0x13e311a",
+      "0x13e6b20",
+      "0x13ec5db"
+    ],
+    "allocator_data": [
+      "0x13d6cd8",
+      "0x13d6f72",
+      "0x13d6ff8",
+      "0x13d76cd",
+      "0x13dd496",
+      "0x13e3110",
+      "0x13e6a00",
+      "0x13e6b15",
+      "0x13ec5d1"
+    ]
+  },
+  "render_function_size": 5692,
+  "visible_store_calls": [
+    "0x10e6fe9",
+    "0x10e7009"
+  ],
+  "host_values": {
+    "state": "0x1fa4d28",
+    "status": "0x1030280",
+    "render": "0x10e6c50",
+    "context_getter": "0x13e1b50",
+    "gui_context": "0x203e558",
+    "alloc": "0x1d3f3f8",
+    "free": "0x1d3f400",
+    "allocator_data": "0x203e560",
+    "mutex_lock": "0x1616534",
+    "mutex_unlock": "0x1616560",
+    "visible": "0x284",
+    "ready": "0x349",
+    "failed": "0x350",
+    "swapchain": "0x510",
+    "queue": "0x518",
+    "context": "0xfc8",
+    "model": "0x1000",
+    "menu": "0x76d0",
+    "image_size": "0x2d2b000",
+    "visible_store": "0xad31e0"
+  },
+  "compiled_layout": {
+    "render_mutex": 0,
+    "visible": 644,
+    "ready": 841,
+    "failed": 848,
+    "swapchain": 1296,
+    "queue": 1304,
+    "context": 4040,
+    "model": 4096,
+    "menu": 30416,
+    "Model": 26312,
+    "editor": 24192,
+    "debug": 128
+  }
+}

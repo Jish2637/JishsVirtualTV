@@ -1,0 +1,67 @@
+Test project G:/CodexCustom/Reskatejishtv/tv-20261205-audit/build
+      Start  1: tv_geometry_tests
+ 1/31 Test  #1: tv_geometry_tests ..................   Passed    0.01 sec
+      Start  2: tv_output_limit_tests
+ 2/31 Test  #2: tv_output_limit_tests ..............   Passed    0.01 sec
+      Start  3: tv_multi_output_tests
+ 3/31 Test  #3: tv_multi_output_tests ..............   Passed    0.01 sec
+      Start  4: tv_attachment_restore_tests
+ 4/31 Test  #4: tv_attachment_restore_tests ........   Passed    0.02 sec
+      Start  5: tv_object_motion_tests
+ 5/31 Test  #5: tv_object_motion_tests .............   Passed    0.01 sec
+      Start  6: tv_reshade_selection_tests
+ 6/31 Test  #6: tv_reshade_selection_tests .........   Passed    0.03 sec
+      Start  7: tv_runtime_tests
+ 7/31 Test  #7: tv_runtime_tests ...................   Passed    0.01 sec
+      Start  8: tv_gpu_tests
+ 8/31 Test  #8: tv_gpu_tests .......................   Passed    3.97 sec
+      Start  9: tv_host_tests
+ 9/31 Test  #9: tv_host_tests ......................   Passed    0.05 sec
+      Start 10: tv_host_layout
+10/31 Test #10: tv_host_layout .....................   Passed    0.01 sec
+      Start 11: tv_resolver_tests
+11/31 Test #11: tv_resolver_tests ..................   Passed    3.55 sec
+      Start 12: tv_hook_transaction_tests
+12/31 Test #12: tv_hook_transaction_tests ..........   Passed    0.01 sec
+      Start 13: tv_native_placement_reader_tests
+13/31 Test #13: tv_native_placement_reader_tests ...   Passed    0.02 sec
+      Start 14: tv_native_identity_tests
+14/31 Test #14: tv_native_identity_tests ...........   Passed    0.01 sec
+      Start 15: tv_restore_presentation_tests
+15/31 Test #15: tv_restore_presentation_tests ......   Passed    0.02 sec
+      Start 16: tv_audio_routing_tests
+16/31 Test #16: tv_audio_routing_tests .............   Passed    0.01 sec
+      Start 17: tv_audio_tests
+17/31 Test #17: tv_audio_tests .....................   Passed    0.02 sec
+      Start 18: tv_asset_preset_tests
+18/31 Test #18: tv_asset_preset_tests ..............   Passed    0.01 sec
+      Start 19: tv_sync_tests
+19/31 Test #19: tv_sync_tests ......................   Passed    0.01 sec
+      Start 20: tv_sync_payload_tests
+20/31 Test #20: tv_sync_payload_tests ..............   Passed    0.01 sec
+      Start 21: tv_bridge_tests
+21/31 Test #21: tv_bridge_tests ....................   Passed    0.09 sec
+      Start 22: tv_selective_features_tests
+22/31 Test #22: tv_selective_features_tests ........   Passed    0.02 sec
+      Start 23: tv_bridge_file_tests
+23/31 Test #23: tv_bridge_file_tests ...............   Passed    0.99 sec
+      Start 24: tv_logging_tests
+24/31 Test #24: tv_logging_tests ...................   Passed    0.02 sec
+      Start 25: tv_performance_cleanup_tests
+25/31 Test #25: tv_performance_cleanup_tests .......   Passed    0.02 sec
+      Start 26: tv_full_setup_tests
+26/31 Test #26: tv_full_setup_tests ................   Passed    0.02 sec
+      Start 27: tv_full_setup_runtime_tests
+27/31 Test #27: tv_full_setup_runtime_tests ........   Passed    0.06 sec
+      Start 28: tv_full_setup_transport_tests
+28/31 Test #28: tv_full_setup_transport_tests ......   Passed    0.82 sec
+      Start 29: tv_borrowed_attachment_tests
+29/31 Test #29: tv_borrowed_attachment_tests .......   Passed    0.02 sec
+      Start 30: tv_sync_timeline_tests
+30/31 Test #30: tv_sync_timeline_tests .............   Passed    0.01 sec
+      Start 31: tv_camera_frame_tests
+31/31 Test #31: tv_camera_frame_tests ..............   Passed    0.01 sec
+
+100% tests passed out of 31
+
+Total Test time (real) =  10.00 sec
